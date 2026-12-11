@@ -1,10 +1,10 @@
 # Privacy Policy
 
-Last updated 18 October 2026.
+Last updated 11 December 2026.
 
 This policy covers **pawa**, the Discord voice-channel recording bot, and **Pawa Companion**,
-its iOS app. The app opens recordings the bot made and does nothing on its own, so the two are
-described together here.
+its app for iOS and Android. The app opens recordings the bot made and does nothing on its own,
+so the two are described together here.
 
 ## The bot
 
@@ -38,16 +38,17 @@ download host — and nothing about you is attached to it.
 **Saving.** A saved recording is written to storage on your device and copied nowhere else.
 Deleting the app deletes the recordings it saved.
 
-**Transcribing.** Transcription runs entirely on your device using Apple's on-device speech
-framework. Neither the audio nor the transcript is uploaded — not to us, not to Apple, not to
+**Transcribing.** Transcription runs entirely on your device. On iOS, it uses Apple's on-device
+speech framework. On Android, it uses the NVIDIA Parakeet speech model, which runs on the phone.
+Neither the audio nor the transcript is uploaded — not to us, not to Apple, not to Google, not to
 anyone.
 
-**Sharing.** If you use the share sheet, the recording goes wherever you send it. What happens
-to it after that is up to that destination's own policy.
+**Sharing.** If you use the share sheet (on iOS) or the share menu (on Android), the recording
+goes wherever you send it. What happens to it after that is up to that destination's own policy.
 
 ## Our websites
 
-These are separate from the iOS app, which uses none of what follows.
+These are separate from the app, which uses none of what follows.
 
 This documentation site counts page views with Plausible and Cloudflare, which set no cookies.
 **app.pawa.im**, where recordings are played and download links open, collects more: it uses
